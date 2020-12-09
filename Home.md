@@ -29,7 +29,9 @@ docker volume rm "${splatoon_stats_compose_project_name}_pgdata$old_pg_version"
 # :tada:
 ```
 
-**docker-compose.yml**
+
+<details><summary><b>Diff</b></summary>
+
 ```diff
 diff --git a/docker-compose.yml b/docker-compose.yml
 index 8ed3c2c..f027e86 100644
@@ -48,7 +50,7 @@ index 8ed3c2c..f027e86 100644
        - ./cache:/app/cache
  
  volumes:
--  pgdata:
+-  pgdata11:
 +  pgdata13:
      driver: "local"
 diff --git a/docker/postgres.Dockerfile b/docker/postgres.Dockerfile
@@ -62,6 +64,7 @@ index 7234451..7a4e13c 100644
  # See "How to extend this image" section in https://hub.docker.com/_/postgres/
  # for how this works.
 ```
+</details>
 
 ## Misc scripts
 
