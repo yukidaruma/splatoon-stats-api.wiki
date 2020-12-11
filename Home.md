@@ -8,7 +8,7 @@ new_pg_version=13
 splatoon_stats_compose_project_name=${PWD##*/} # Assume COMPOSE_PROJECT_NAME = ${PWD##*/}
 
 # 1. Stop `postgres` container (Note: use `down` instead of `stop`; See: https://docs.docker.com/compose/reference/down/)
-docker-compose down postgres
+docker-compose down
 
 # 2. Edit postgres.Dockerfile / docker-compose.yml (See diff below)
 vi docker/postgres.Dockerfile
