@@ -70,8 +70,8 @@ index 7234451..7a4e13c 100644
 
 ```sh
 # Dumping database (with compression)
-docker-compose exec -T postgres pg_dump -Fc --no-acl --no-owner --create --clean --if-exists -U postgres sranking > sranking-dump
+docker-compose exec -T postgres pg_dump -Fc --no-acl --no-owner --create --clean --if-exists -U postgres sranking > "sranking-dump-`date "+%Y%m%d"`"
 
 # Restoring from dump
-docker-compose exec -T postgres pg_restore -d sranking -U postgres < sranking-dump
+docker-compose exec -T postgres pg_restore -d sranking -U postgres < sranking-dump-YYYYMMDD
 ```
